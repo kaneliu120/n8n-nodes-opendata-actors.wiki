@@ -1,6 +1,6 @@
 # FAQ
 
-### Do I need an OpenData Best account?
+### Do I need an OpenData Shop account?
 
 No. The nodes run the Actors on Apify with your own Apify token; usage is billed by Apify per delivered row, capped by Max Total Charge.
 
